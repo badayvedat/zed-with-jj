@@ -9271,6 +9271,24 @@ dependencies = [
 ]
 
 [[package]]
+name = "jj_ui"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "buffer_diff",
+ "editor",
+ "fs",
+ "gpui",
+ "language",
+ "multi_buffer",
+ "project",
+ "settings",
+ "ui",
+ "util",
+ "workspace",
+]
+
+[[package]]
 name = "jni"
 version = "0.21.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -22905,6 +22923,7 @@ dependencies = [
  "inspector_ui",
  "install_cli",
  "itertools 0.14.0",
+ "jj_ui",
  "journal",
  "json_schema_store",
  "keymap_editor",

@@ -1001,6 +1001,16 @@
     // Default: 0
     "commit_title_max_length": 0,
   },
+  "jj_panel": {
+    // Whether to show the jj panel button in the status bar.
+    "button": true,
+    // Where to dock the jj panel. Can be 'left' or 'right'.
+    "dock": "right",
+    // Default width of the jj panel.
+    "default_width": 360,
+    // Whether the jj panel should open on startup.
+    "starts_open": false,
+  },
   "message_editor": {
     // Whether to automatically replace emoji shortcodes with emoji characters.
     // For example: typing `:wave:` gets replaced with `👋`.
